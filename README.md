@@ -105,3 +105,11 @@ This course is intended for upper-level undergraduate or graduate students in El
 
 For collaboration or questions, feel free to reach out via GitHub Issues or through institutional channels.
 
+## 📄 License
+
+My own work in this repository (code, testbenches, scripts, reports and documentation) is licensed under the [MIT License](LICENSE).
+
+**Third-party materials are not included** and belong to their authors:
+- **BVM library** (`bvm/`: `bvm_pkg.sv`, `bvm_macros.svh`, `bvm_comparator.svh`, `bvm_cover.svh`, `system_clock.c`), Copyright (c) 2017 UFCG, author Elmar Melcher (Brazil-IP). The testbenches need it: place the library in `Pratic_in_class/bvm/` and `project_final/bvm/` before simulating.
+
+*Meu próprio trabalho neste repositório está sob a licença MIT. Materiais de terceiros (listados acima) não estão incluídos e pertencem aos seus autores.*
